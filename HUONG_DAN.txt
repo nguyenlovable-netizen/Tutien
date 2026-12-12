@@ -9,3 +9,8 @@ Cách ra APK (giống Crisp, không cần keystore):
 Lần sau sửa code: tăng versionCode trong app/build.gradle.kts, commit, push.
 
 Sửa hình pixel: tools/sprites.py rồi chạy python3 tools/gen_sprites.py
+
+--- v2.0 ---
+Mới: Trang bị (rơi từ yêu thú, cường hóa), 6 kỹ năng (tự động hoặc bấm tay), 9 hào quang,
+ngoại hình tu sĩ đổi theo cảnh giới, 9 loại yêu thú và 9 vùng đất có bầu trời riêng.
+Tab mới "Hành Trang" gồm Trang Bị / Kỹ Năng / Hào Quang. Save cũ vẫn dùng được.
