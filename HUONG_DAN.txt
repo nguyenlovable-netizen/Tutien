@@ -1,0 +1,11 @@
+TU TIEN - game idle tu tiên pixel (Kotlin thuần, không thư viện ngoài)
+
+Cách ra APK (giống Crisp, không cần keystore):
+1. Tạo repo GitHub mới, ví dụ tutien.
+2. Giải nén zip, trong thư mục TuTien chạy:
+   git init -b main && git add -A && git commit -m "v1" && git remote add origin https://github.com/TEN_BAN/tutien.git && git push -u origin main
+3. Đợi khoảng 5-8 phút. APK nằm ở:
+   https://github.com/TEN_BAN/tutien/releases/latest/download/TuTien.apk
+Lần sau sửa code: tăng versionCode trong app/build.gradle.kts, commit, push.
+
+Sửa hình pixel: tools/sprites.py rồi chạy python3 tools/gen_sprites.py

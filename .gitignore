@@ -1,0 +1,5 @@
+build/
+.gradle/
+local.properties
+crisp.jks
+__pycache__/
